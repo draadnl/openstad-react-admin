@@ -34,7 +34,7 @@
     "react-redux-router": "0.0.14",
     "react-router": "^5.2.0",
     "react-router-redux": "^4.0.8",
-    "react-scripts": "^4.0.3",
+    "react-scripts": "^5.0.1",
     "recharts": "^1.8.5",
     "xlsx": "^0.17.3"
   },
